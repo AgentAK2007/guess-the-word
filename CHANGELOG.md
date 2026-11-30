@@ -1,3 +1,9 @@
+# [1.1.0](https://github.com/AgentAK2007/guess-the-word/compare/v1.0.1...v1.1.0) (2026-11-30)
+
+### Features
+
+* add automation documentation to readme ([61036f4](https://github.com/AgentAK2007/guess-the-word/commit/61036f40c08c768378e53bdfe6c8a68e29d6dce4))
+
 ## [1.0.1](https://github.com/AgentAK2007/guess-the-word/compare/v1.0.0...v1.0.1) (2026-11-30)
 
 ### Bug Fixes
