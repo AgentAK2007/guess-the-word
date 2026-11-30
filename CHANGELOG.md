@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/AgentAK2007/guess-the-word/compare/v1.0.0...v1.0.1) (2026-11-30)
+
+### Bug Fixes
+
+* adjust readme formatting ([c3356c5](https://github.com/AgentAK2007/guess-the-word/commit/c3356c5329e14967e53c0a1a71f9ea0cca6c181a))
+
 # 1.0.0 (2026-11-30)
 
 ### Features
