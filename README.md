@@ -46,3 +46,7 @@ python -m pytest -q test_main.py
 ## Automation
 
 This repository uses Renovate Bot for dependency updates and semantic-release for automated versioning.
+
+## Versioning
+
+Starting from v2.0.0, releases follow automated Semantic Versioning.
