@@ -41,3 +41,4 @@ python -m pytest -q test_main.py
 
 - `main.py`: game logic and terminal game loop
 - `test_main.py`: unit tests for `update_game_state`
+
