@@ -1,3 +1,11 @@
+# [2.0.0](https://github.com/AgentAK2007/guess-the-word/compare/v1.1.0...v2.0.0) (2026-11-30)
+
+* feat!: adopt semantic versioning v2 workflow ([57c47bd](https://github.com/AgentAK2007/guess-the-word/commit/57c47bdbddc59c4de5e87380807791e30fcb1ad0))
+
+### BREAKING CHANGES
+
+* release versioning is now managed automatically by semantic-release
+
 # [1.1.0](https://github.com/AgentAK2007/guess-the-word/compare/v1.0.1...v1.1.0) (2026-11-30)
 
 ### Features
